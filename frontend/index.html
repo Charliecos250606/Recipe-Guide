@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="cuisine-logo.png" />
+    <title>Cusine Guide</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="container">
+    <header>
+      <div class="navbar py-3">
+        <div class="logo-img">
+          <div>
+            <img src="cuisine-logo.png" alt="My logo image" class="logo" />
+            <p>Cuisine Guide</p>
+          </div>
+        </div>
+
+        <nav>
+          <ul>
+            <li>Home</li>
+            <li>Recipe</li>
+            <li>Categories</li>
+            <li>About</li>
+          </ul>
+          <div>
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span><i class="fa-regular fa-circle-user"></i></span>
+          </div>
+        </nav>
+        <button class="toggle-btn">
+          <span><i class="fa-solid fa-bars"></i></span>
+        </button>
+      </div>
+
+      <div class="search-head pb-5">
+        <input
+          type="text"
+          id="search-recipe"
+          placeholder="Search for recipes, ingredients, cuisines..."
+        />
+
+        <button id="search">Search</button>
+      </div>
+    </header>
+    <main>
+      <div id="search-result">
+        <!-- <h2>Search results for "Pasta"</h2>
+        <p>24 recipes found</p> -->
+      </div>
+
+      <section id="food-menu" class="container">
+        <div class="card">
+          <img src="cherv silveardo.jpg" alt="" />
+          <div class="info">
+            <div>
+              <h2>Creamy Carlic Parmesan Pasta</h2>
+              <p class="summary">
+                A rich and creamy pasta with garlic, parmesan cheese and herbs.
+              </p>
+            </div>
+            <div>
+              <div class="details">
+                <p>
+                  <span><i class="fa-regular fa-clock"></i></span> 25 mins
+                </p>
+                <p>
+                  <span><i class="fa-solid fa-user-group"></i></span> 4 servings
+                </p>
+                <p>
+                  <span><i class="fa-solid fa-star"></i></span> 4.7
+                </p>
+              </div>
+              <button>
+                View Recipe
+                <span><i class="fa-solid fa-arrow-right-long"></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="cherv silveardo.jpg" alt="" />
+          <div class="info">
+            <div>
+              <h2>Creamy Carlic Parmesan Pasta</h2>
+              <p class="summary">
+                A rich and creamy pasta with garlic, parmesan cheese and herbs.
+              </p>
+            </div>
+            <div>
+              <div class="details">
+                <p>
+                  <span><i class="fa-regular fa-clock"></i></span> 25 mins
+                </p>
+                <p>
+                  <span><i class="fa-solid fa-user-group"></i></span> 4 servings
+                </p>
+                <p>
+                  <span><i class="fa-solid fa-star"></i></span> 4.7
+                </p>
+              </div>
+              <button>
+                View Recipe
+                <span><i class="fa-solid fa-arrow-right-long"></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="cherv silveardo.jpg" alt="" />
+          <div class="info">
+            <div>
+              <h2>Creamy Carlic Parmesan Pasta</h2>
+              <p class="summary">
+                A rich and creamy pasta with garlic, parmesan cheese and herbs.
+              </p>
+            </div>
+            <div>
+              <div class="details">
+                <p>
+                  <span><i class="fa-regular fa-clock"></i></span> 25 mins
+                </p>
+                <p>
+                  <span><i class="fa-solid fa-user-group"></i></span> 4 servings
+                </p>
+                <p>
+                  <span><i class="fa-solid fa-star"></i></span> 4.7
+                </p>
+              </div>
+              <button>
+                View Recipe
+                <span><i class="fa-solid fa-arrow-right-long"></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="pagination py-5"></section>
+    </main>
+    <script src="index.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      const header = document.querySelector("header");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 10) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+    </script>
+  </body>
+</html>
